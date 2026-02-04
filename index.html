@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        background: rgb(225, 226, 225);
+        font-family: arial, sans-serif;
+    }
+    .card{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px;
+        padding: 20px;
+        width: 50%;
+        background: linear-gradient(45deg, rgb(251, 251, 255), rgb(252, 252, 253));
+        height: 35vh;
+        border-radius: 10px;
+        box-shadow: 10px 10px 15px black;
+        
+    }
+    .class{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        margin: 30px;
+
+    }
+    .class h1{
+        color: rgb(112, 46, 199);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .message{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    #msg{
+        padding: 15px;
+        margin: 20px;
+        border-radius: 10px;
+        border: rgb(83, 46, 214) solid;
+
+    }
+    #msg::placeholder{
+        text-align: center;
+    }
+    button{
+        margin: 5px;
+        padding: 6px 15px;
+        border: 2px solid rgb(83, 46, 214);
+        border-radius: 50px;
+        cursor: pointer;
+    }
+    p{
+        padding: 2px;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+</style>
+<body>
+    <h1>Hello, this is a test</h1>
+    <div class="card">
+        <div class="class">
+            <h1>My card send me message</h1>
+            <p> Hello you can contact me at any time you want am free for now if you dont mind call me via these templates</p>
+            <div class="message">
+                <input type="text" id="msg" placeholder="message me...">
+                <button onclick="alert('message sent successfully!')" type="submit">send</button>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+    </script>
+</body>
+</html>
